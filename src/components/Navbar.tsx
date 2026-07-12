@@ -97,7 +97,7 @@ const ProductsDropdown = ({
                   className={`flex items-center gap-2 px-4 py-2.5 font-body text-sm transition-colors ${
                     pathname === child.path
                       ? "text-primary font-semibold bg-primary/5"
-                      : "text-foreground hover:text-primary hover:bg-primary/5"
+                      : "text-[#F5F5DC] hover:text-primary hover:bg-primary/5"
                   }`}
                 >
                   <span className="w-1.5 h-1.5 rounded-full bg-primary/40 flex-shrink-0" />
@@ -235,7 +235,7 @@ const Navbar = () => {
                     isActive(link.path)
                       ? "bg-primary text-primary-foreground shadow-sm"
                       : scrolled
-                      ? "text-foreground/80 hover:text-foreground"
+                      ? "text-[#F5F5DC]/80 hover:text-[#F5F5DC]"
                       : "text-white/80 hover:text-white"
                   }`}
                 >
@@ -305,7 +305,7 @@ const Navbar = () => {
               exit={{ opacity: 0, y: -10 }}
               transition={{ duration: 0.22, ease: "easeOut" }}
             >
-              <div className="max-w-[1200px] mx-auto px-5 py-4 flex flex-col">
+              <div className="max-w-[1200px] mx-auto px-5 py-4 flex flex-col text-[#F5F5DC]">
                 {navLinks.map((link, i) => (
                   <motion.div
                     key={link.path}
@@ -318,7 +318,7 @@ const Navbar = () => {
                         <button
                           onClick={() => setMobileProductsOpen((v) => !v)}
                           className={`flex items-center justify-between w-full font-body text-base py-3 border-b border-border/40 transition-colors ${
-                            isActive(link.path) ? "text-primary font-semibold " : "text-foreground"
+                            isActive(link.path) ? "text-primary font-semibold " : "text-[#F5F5DC]"
                           }`}
                         >
                           {link.label}
@@ -339,7 +339,7 @@ const Navbar = () => {
                               className="overflow-hidden"
                             >
                               <div className="pl-4 py-1 flex flex-col">
-                                <Link to={link.path} className="font-body text-sm py-2.5 text-muted-foreground hover:text-primary transition-colors">
+                                <Link to={link.path} className="font-body text-sm py-2.5 text-[#F5F5DC]/85 hover:text-primary transition-colors">
                                   All Products
                                 </Link>
                                 {link.children.map((child) => (
@@ -349,7 +349,7 @@ const Navbar = () => {
                                     className={`flex items-center gap-2 font-body text-sm py-2.5 transition-colors ${
                                       location.pathname === child.path
                                         ? "text-primary font-semibold"
-                                        : "text-muted-foreground hover:text-primary"
+                                        : "text-[#F5F5DC]/85 hover:text-primary"
                                     }`}
                                   >
                                     <span className="w-1.5 h-1.5 rounded-full bg-primary/50" />
@@ -367,7 +367,7 @@ const Navbar = () => {
                         className={`font-body text-base py-3 border-b border-border/40 flex items-center justify-between transition-colors ${
                           isActive(link.path)
                             ? "text-primary font-semibold"
-                            : "text-foreground hover:text-primary"
+                            : "text-[#F5F5DC] hover:text-primary"
                         }`}
                       >
                         {link.label}
