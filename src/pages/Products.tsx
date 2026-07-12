@@ -40,10 +40,10 @@ const Products = () => (
                 <div className={index % 2 === 1 ? "lg:order-2" : ""}>
                   <Link to={`/products/${category.categoryKey}`} className="block rounded-2xl overflow-hidden shadow-organic group">
                     <img
-                      src={category.cardImage}
-                      alt={category.categoryName}
-                      className="w-full h-72 lg:h-80 object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
+        src={category.cardImage}
+        alt={category.categoryName}
+        className="w-full h-[296px] lg:h-[320px] object-cover"
+    />
                   </Link>
                 </div>
                 <div className={index % 2 === 1 ? "lg:order-1" : ""}>

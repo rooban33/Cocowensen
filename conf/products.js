@@ -1,7 +1,7 @@
 import heroFarm from "../src/assets/hero-coconut-farm.jpg";
-import cocoPeatImg from "../src/assets/peat.png";
-import cocoChipsImg from "../src/assets/coco-chips.jpg";
-import cocoFibreImg from "../src/assets/fibre.png";
+import cocoPeatImg from "../src/assets/peat.jpg";
+import cocoChipsImg from "../src/assets/chips-hand.jpg";
+import cocoFibreImg from "../src/assets/fibre.jpg";
 import block5kg from "../src/assets/block-5kg.png";
 import block650 from "../src/assets/block-650g.png";
 

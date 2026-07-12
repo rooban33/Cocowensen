@@ -1,16 +1,16 @@
 import { useState, FormEvent } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import ScrollReveal from "@/components/ScrollReveal";
-import { MapPin, Mail, Phone, Clock, Building2, Globe, CheckCircle } from "lucide-react";
+import { MapPin, Mail, Phone, Clock, Building2, Globe, CheckCircle, Factory } from "lucide-react";
 import heroFarm from "@/assets/hero-coconut-farm.jpg";
 
 const contactInfo = [
   { icon: Building2, label: "Company", value: "Cocowensen (Pvt) Ltd" },
-  { icon: MapPin, label: "Address", value: "42 Coconut Lane, Colombo 05, Sri Lanka" },
-  { icon: Mail, label: "Email", value: "info@cocowensen.com" },
-  { icon: Phone, label: "Phone", value: "+94 11 234 5678" },
-  { icon: Globe, label: "Export Inquiries", value: "exports@cocowensen.com" },
-  { icon: Clock, label: "Working Hours", value: "Mon–Fri: 8:00 AM – 5:30 PM (GMT+5:30)" },
+  { icon: Factory, label: "Manufacturing Address", value: "215B, Vinayakapuram,Athanur,Rasipuram,Namakkal dt-637001." },
+  { icon: MapPin, label: "Sales Office", value: "Kalvarijos Gatve 7-202, LT-46349 Kaunas, Lithuania." , mobile: "+31 684002546"},
+  { icon: Mail, label: "Email", value: "cocowensen@gmail.com" },
+  { icon: Phone, label: "Phone", value: "+91 7418285259" },
+  { icon: Globe, label: "Export Inquiries", value: "exports@cocowensen.com" }
 ];
 
 const Contact = () => {
@@ -62,7 +62,11 @@ const Contact = () => {
                       <div>
                         <p className="font-body text-xs text-muted-foreground uppercase tracking-wider">{c.label}</p>
                         <p className="font-body text-foreground font-medium">{c.value}</p>
+                        {c.mobile && (
+                          <p className="font-body text-foreground font-medium">{c.mobile}</p>
+                        )}
                       </div>
+                      
                     </div>
                   ))}
                 </div>
@@ -179,7 +183,7 @@ const Contact = () => {
       </section>
 
       {/* Map placeholder */}
-      <section className="pb-24">
+      {/* <section className="pb-24">
         <div className="container mx-auto px-4">
           <ScrollReveal>
             <div className="rounded-2xl overflow-hidden shadow-organic bg-muted h-80 flex items-center justify-center">
@@ -191,7 +195,7 @@ const Contact = () => {
             </div>
           </ScrollReveal>
         </div>
-      </section>
+      </section> */}
     </div>
   );
 };

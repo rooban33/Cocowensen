@@ -33,7 +33,7 @@ const About = () => (
           transition={{ duration: 0.8, delay: 0.2 }}
           className="font-body text-lg text-primary-foreground/80 mt-4 max-w-xl"
         >
-          Our story, our mission, and the journey from coconut plantation to your greenhouse.
+          Who are we
         </motion.p>
       </div>
     </section>
@@ -44,14 +44,13 @@ const About = () => (
         <div className="grid md:grid-cols-2 gap-16 items-center">
           <ScrollReveal direction="left">
             <div>
-              <span className="font-body text-xs tracking-widest uppercase text-primary font-semibold mb-3 block">Our Story</span>
-              <h2 className="font-display text-3xl font-bold text-foreground mb-6">From Husks to Growth</h2>
+              {/* <span className="font-body text-xs tracking-widest uppercase text-primary font-semibold mb-3 block">Our Story</span> */}
+              <h2 className="font-display text-3xl font-bold text-foreground mb-6">Who are we</h2>
               <p className="font-body text-muted-foreground leading-relaxed mb-4">
-                Cocowensen was born from a simple belief: that the humble coconut husk holds the key to sustainable agriculture. Founded in 2010 in Sri Lanka — the heart of coconut country — we set out to transform this natural byproduct into world-class growing media.
-              </p>
+                Cocowensen is a trusted Indian supplier of high quality coir-based products, built on a strong foundation of manufacturing excellence, quality, and global customer service. Backed by three manufacturing units in India and a dedicated team of five experienced partners, we are committed to supplying high-quality coco peat, coir fiber, coir chips, grow bags, and other coir products to customers across the world.
+                 </p>
               <p className="font-body text-muted-foreground leading-relaxed">
-                Today, we work directly with coconut farming communities, ensuring fair sourcing while processing raw husks into premium coco peat, coco fibre, coco chips, and grow bags that help growers worldwide achieve better yields sustainably.
-              </p>
+                </p>
             </div>
           </ScrollReveal>
           <ScrollReveal direction="right">
@@ -74,8 +73,7 @@ const About = () => (
               </div>
               <h3 className="font-display text-2xl font-bold text-foreground mb-4">Our Mission</h3>
               <p className="font-body text-muted-foreground leading-relaxed">
-                To provide the world's highest-quality coconut-based growing media while supporting sustainable practices, empowering local communities, and enabling modern agriculture to thrive naturally.
-              </p>
+                To deliver world-class products directly from our manufacturing facilities to international buyers with complete transparency, consistent quality, and reliable service.</p>
             </div>
           </ScrollReveal>
           <ScrollReveal delay={0.15}>
@@ -83,10 +81,10 @@ const About = () => (
               <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mb-6">
                 <Eye className="w-7 h-7 text-primary" />
               </div>
-              <h3 className="font-display text-2xl font-bold text-foreground mb-4">Our Vision</h3>
+              <h3 className="font-display text-2xl font-bold text-foreground mb-4">What Makes Us Different</h3>
               <p className="font-body text-muted-foreground leading-relaxed">
-                To be the world's most trusted name in coconut-based substrates — pioneering innovation in sustainable growing solutions that nourish plants and protect the planet.
-              </p>
+                Unlike many exporters who rely on intermediaries or brokers, Cocowensen works directly with customers worldwide. From the initial enquiry to production, quality inspection, documentation, shipment, and final delivery, our team manages every stage of the export process.
+                </p>
             </div>
           </ScrollReveal>
         </div>
@@ -105,17 +103,20 @@ const About = () => (
           </ScrollReveal>
           <ScrollReveal direction="right">
             <div>
-              <span className="font-body text-xs tracking-widest uppercase text-primary font-semibold mb-3 block">Manufacturing</span>
-              <h2 className="font-display text-3xl font-bold text-foreground mb-6">State-of-the-Art Processing</h2>
+              <span className="font-body text-xs tracking-widest uppercase text-primary font-semibold mb-3 block">Team</span>
+              <h2 className="font-display text-3xl font-bold text-foreground mb-6">Business Functions</h2>
               <p className="font-body text-muted-foreground leading-relaxed mb-4">
-                Our modern facilities use advanced machinery to wash, dry, grade, and compress coconut coir into consistent, high-quality products. Every batch undergoes rigorous quality control.
-              </p>
-              <ul className="space-y-3 font-body text-muted-foreground">
+                At Cocowensen, every process is led by a dedicated partner with the expertise to drive operational excellence. Clearly defined responsibilities ensure focused leadership and effective management across the organization.</p>
+                <p className="font-body text-muted-foreground leading-relaxed">
+                  Each individual partner is responsible for a specific business function. including,
+                 </p>
+              <ul className="space-y-3 font-body text-muted-foreground" style={{ paddingTop: "10px" }}>
                 {[
-                  "Triple-washed for low EC levels",
-                  "Precision-graded particle sizes",
-                  "Hydraulic compression for efficient shipping",
-                  "Quality tested to international standards",
+                  "Domestic Procurement & Market Development",
+                  "Manufacturing & Quality Assurance",
+                  "Procurement & Supply Chain",
+                  "Finance & Accounts",
+                  "International Sales & Marketing",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3">
                     <span className="w-2 h-2 rounded-full bg-primary mt-2 flex-shrink-0" />

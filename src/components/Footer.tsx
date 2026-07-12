@@ -56,17 +56,17 @@ const Footer = () => (
         <div>
           <h4 className="font-display text-base font-semibold mb-4">Contact</h4>
           <div className="flex flex-col gap-3 font-body text-sm opacity-80">
-            <div className="flex items-center gap-2"><MapPin size={16} /> Colombo, Sri Lanka</div>
+            <div className="flex items-center gap-2"><MapPin size={16} /> Lithuania, Netherland</div>
             <div className="flex items-center gap-2"><Mail size={16} /> info@cocowensen.com</div>
-            <div className="flex items-center gap-2"><Phone size={16} /> +94 11 234 5678</div>
+            <div className="flex items-center gap-2"><Phone size={16} /> +31 684002546</div>
           </div>
-          <div className="flex gap-3 mt-4">
+          {/* <div className="flex gap-3 mt-4">
             {["Facebook", "LinkedIn", "Instagram"].map((s) => (
               <a key={s} href="#" className="w-9 h-9 rounded-full border border-primary-foreground/30 flex items-center justify-center text-xs font-body opacity-70 hover:opacity-100 hover:bg-primary-foreground/10 transition-all">
                 {s[0]}
               </a>
             ))}
-          </div>
+          </div> */}
         </div>
       </div>
 

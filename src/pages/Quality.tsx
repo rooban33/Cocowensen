@@ -152,7 +152,7 @@ const Quality = () => (
               Our products are manufactured in compliance with international horticultural standards. We continuously invest in quality improvements to exceed industry benchmarks.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
-              {["ISO 9001:2015", "RHP Certified", "OMRI Listed", "GAP Compliant"].map((cert) => (
+              {["ISO 9001:2015", "GMP"].map((cert) => (
                 <span key={cert} className="px-5 py-2.5 rounded-full bg-primary/10 font-body text-sm font-medium text-primary">
                   {cert}
                 </span>
