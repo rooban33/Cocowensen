@@ -1,0 +1,44 @@
+.productCard{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+
+}
+
+.productCardImg{
+    width: 350px !important;
+}
+
+.productDetails{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    flex: 1;
+}
+
+.specDiv{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 30px;
+
+    p{
+        margin-top: -30px;
+        opacity: 0.8;
+        font-family:'Courier New', Courier, monospace;
+    }
+}
+
+@media (max-width: 768px) {
+    .productCard {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .productDetails {
+        padding: 0;
+    }
+}

@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 30% 96%;
+    --foreground: 25 30% 12%;
+
+    --card: 40 25% 94%;
+    --card-foreground: 25 30% 12%;
+
+    --popover: 40 30% 96%;
+    --popover-foreground: 25 30% 12%;
+
+    --primary: 142 40% 32%;
+    --primary-foreground: 40 30% 96%;
+
+    --secondary: 30 25% 30%;
+    --secondary-foreground: 40 30% 96%;
+
+    --muted: 35 20% 88%;
+    --muted-foreground: 25 15% 45%;
+
+    --accent: 38 50% 75%;
+    --accent-foreground: 25 30% 12%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 20% 82%;
+    --input: 35 20% 82%;
+    --ring: 142 40% 32%;
+
+    --radius: 0.75rem;
+
+    --coconut-brown: 25 35% 22%;
+    --coconut-brown-light: 30 25% 35%;
+    --leaf-green: 142 40% 32%;
+    --leaf-green-light: 140 35% 45%;
+    --leaf-green-dark: 145 45% 22%;
+    --sand-beige: 38 50% 85%;
+    --sand-beige-light: 40 40% 92%;
+    --cream: 40 30% 96%;
+    --warm-gold: 38 60% 55%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Source Sans 3', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient-primary {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--leaf-green)), hsl(var(--leaf-green-light)));
+  }
+
+  .bg-coconut-gradient {
+    background: linear-gradient(135deg, hsl(var(--coconut-brown)), hsl(var(--coconut-brown-light)));
+  }
+
+  .bg-nature-gradient {
+    background: linear-gradient(180deg, hsl(var(--cream)), hsl(var(--sand-beige-light)));
+  }
+
+  .bg-hero-overlay {
+    background: linear-gradient(180deg, hsla(var(--coconut-brown), 0.7), hsla(var(--coconut-brown), 0.4) 50%, hsla(var(--leaf-green-dark), 0.6));
+  }
+
+  .bg-section-alt {
+    background: hsl(var(--sand-beige-light));
+  }
+
+  .shadow-organic {
+    box-shadow: 0 10px 40px -10px hsla(var(--coconut-brown), 0.2);
+  }
+
+  .shadow-card-hover {
+    box-shadow: 0 20px 60px -15px hsla(var(--coconut-brown), 0.3);
+  }
+}
+
+/* Floating leaves animation */
+@keyframes float-leaf {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-20px) rotate(5deg); }
+  50% { transform: translateY(-10px) rotate(-3deg); }
+  75% { transform: translateY(-25px) rotate(7deg); }
+}
+
+@keyframes float-gentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes bounce-gentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes parallax-drift {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(10px, -15px); }
+}
+
+.animate-float-leaf { animation: float-leaf 6s ease-in-out infinite; }
+.animate-float-gentle { animation: float-gentle 3s ease-in-out infinite; }
+.animate-spin-slow { animation: spin-slow 8s linear infinite; }
+.animate-bounce-gentle { animation: bounce-gentle 2s ease-in-out infinite; }
+.animate-fade-up { animation: fade-up 0.8s ease-out forwards; }
+.animate-parallax-drift { animation: parallax-drift 8s ease-in-out infinite; }
+
+/* Smooth scrollbar */
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--sand-beige-light));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--coconut-brown-light));
+  border-radius: 4px;
+}
