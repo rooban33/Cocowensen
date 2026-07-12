@@ -5,7 +5,7 @@ import { productCategories } from "../../conf/products.js";
 const Footer = () => (
   <footer className="bg-coconut-gradient text-primary-foreground">
     <div className="container mx-auto px-4 py-16">
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
         {/* Brand */}
         <div>
           <div className="flex items-center gap-2 mb-4">
@@ -36,24 +36,9 @@ const Footer = () => (
           </div>
         </div>
 
-        {/* Products */}
-        <div>
-          <h4 className="font-display text-base font-semibold mb-4">Products</h4>
-          <div className="flex flex-col gap-2">
-            {productCategories.map((product) => (
-              <Link
-                key={product.categoryKey}
-                to={`/products/${product.categoryKey}`}
-                className="font-body text-sm opacity-80 hover:opacity-100 transition-opacity"
-              >
-                {product.categoryName}
-              </Link>
-            ))}
-          </div>
-        </div>
 
         {/* Contact */}
-        <div>
+        <div className="md:col-span-2 lg:col-span-1 md:justify-self-end">
           <h4 className="font-display text-base font-semibold mb-4">Contact</h4>
           <div className="flex flex-col gap-3 font-body text-sm opacity-80">
             <div className="flex items-center gap-2"><MapPin size={16} /> Lithuania, Netherland</div>
